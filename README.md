@@ -27,6 +27,7 @@ My experience working in IT sparked a strong interest in cybersecurity and how s
 | Command Injection Alerts | <a href="https://github.com/unbreakit/LetsDefend-Command-Injection-Alerts">Command Injection Alerts</a>|
 | Phishing Alerts | <a href="https://github.com/unbreakit/LetsDefend-Phishing-Alerts">Phishing Alerts</a>|
 | SQL Injection Alerts | <a href="https://github.com/unbreakit/LetsDefend-SQL-Injection-Alerts">SQL Injection Alerts</a>|
+| Misc Alerts | <a href="https://github.com/unbreakit/LetsDefend-Misc-Alerts">Misc Alerts</a>|
 
 ## TryHackMe Challenges
 
